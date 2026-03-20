@@ -1,0 +1,77 @@
+========================================
+HSM Token Übersicht - Berlin Wahl
+Erstellt am: 2026-02-18 09:05:12
+========================================
+
+Bezirk: BerlinMitte
+  PIN:    3620
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinPank
+  PIN:    7387
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinRein
+  PIN:    3735
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinSpan
+  PIN:    3586
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinStZe
+  PIN:    2500
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinChaWi
+  PIN:    1898
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinTeSch
+  PIN:    5029
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinNeuk
+  PIN:    7929
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinFrKr
+  PIN:    1759
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinTrKoe
+  PIN:    4017
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinMaHe
+  PIN:    8419
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
+Bezirk: BerlinLicht
+  PIN:    6531
+  SO-PIN: 123456
+  Serial: N/A
+  Status: OK
+
